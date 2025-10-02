@@ -1,1 +1,1 @@
-# Migratory-Birds-algo
+# Migratory-Birds-algo This program counts how many times each bird type (1–5) appears in the list. It then returns the type with the highest frequency, choosing the smallest type number if there’s a tie.
